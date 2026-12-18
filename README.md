@@ -127,6 +127,7 @@ Companion list: [awesome-derivatives-data](https://github.com/ruleaker/awesome-d
 
 ## Tools & Dashboards
 
+- [CatalystCal](https://catalystcal.com/) - Free economic calendar for liquidity-moving US releases: CPI, PPI, FOMC, and jobs reports.
 - [TradingView Economies](https://www.tradingview.com/markets/economies-and-markets/) - Free macro charts and screens.
 - [FRED Graph Builder](https://fredgraph.stlouisfed.org/) - Build custom multi-series charts, share by URL.
 - [World Government Bonds](https://www.worldgovernmentbonds.com/) - Live sovereign yields and curves.
